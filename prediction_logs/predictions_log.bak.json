@@ -1,0 +1,95 @@
+[
+  [
+    [
+      [
+        [
+          {
+            "timestamp": "2026-04-08T22:17:12+0530",
+            "input": {
+              "Pregnancies": "1",
+              "Glucose": "120",
+              "BloodPressure": "70",
+              "SkinThickness": "20",
+              "Insulin": "79",
+              "BMI": "32",
+              "DiabetesPedigreeFunction": "0.5",
+              "Age": "33"
+            },
+            "prediction": {
+              "probability": 0.2045,
+              "predicted_class": 0
+            }
+          }
+        ],
+        {
+          "timestamp": "2026-04-08T22:25:35+0530",
+          "input": {
+            "Pregnancies": "1",
+            "Glucose": "120",
+            "BloodPressure": "70",
+            "SkinThickness": "20",
+            "Insulin": "79",
+            "BMI": "32",
+            "DiabetesPedigreeFunction": "0.5",
+            "Age": "33"
+          },
+          "prediction": {
+            "probability": 0.2045,
+            "predicted_class": 0
+          }
+        }
+      ],
+      {
+        "timestamp": "2026-04-08T22:26:01+0530",
+        "input": {
+          "Pregnancies": "2",
+          "Glucose": "120",
+          "BloodPressure": "70",
+          "SkinThickness": "22",
+          "Insulin": "80",
+          "BMI": "33",
+          "DiabetesPedigreeFunction": "0.5",
+          "Age": "30"
+        },
+        "prediction": {
+          "probability": 0.2165,
+          "predicted_class": 0
+        }
+      }
+    ],
+    {
+      "timestamp": "2026-04-08T22:26:35+0530",
+      "input": {
+        "Pregnancies": "3",
+        "Glucose": "140",
+        "BloodPressure": "140",
+        "SkinThickness": "30",
+        "Insulin": "80",
+        "BMI": "40.0",
+        "DiabetesPedigreeFunction": "2.0",
+        "Age": "40"
+      },
+      "prediction": {
+        "probability": 0.8906,
+        "predicted_class": 1
+      }
+    }
+  ],
+  {
+    "timestamp": "2026-04-08T22:27:11+0530",
+    "input": {
+      "Pregnancies": "2",
+      "Glucose": "120",
+      "BloodPressure": "70",
+      "SkinThickness": "22",
+      "Insulin": "80",
+      "BMI": "33",
+      "DiabetesPedigreeFunction": "0.5",
+      "Age": "30"
+    },
+    "prediction": {
+      "probability": 0.2165,
+      "predicted_class": 0
+    }
+  }
+]

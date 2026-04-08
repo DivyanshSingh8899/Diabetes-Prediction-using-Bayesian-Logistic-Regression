@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Diabetes Prediction</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 40px; background: #f2f6fb; }
+    .container { max-width: 560px; margin: auto; padding: 24px; background: white; border-radius: 12px; box-shadow: 0 12px 30px rgba(0,0,0,0.08); }
+    h1 { margin-bottom: 0.5rem; }
+    label { display: block; margin-top: 16px; font-weight: 600; }
+    input { width: 100%; padding: 10px 12px; margin-top: 6px; border: 1px solid #ccd3db; border-radius: 8px; }
+    button { margin-top: 20px; width: 100%; padding: 12px; background: #356dc9; color: white; border: none; border-radius: 10px; cursor: pointer; font-size: 16px; }
+    button:hover { background: #2a57ac; }
+    .result { margin-top: 24px; padding: 16px; border-radius: 10px; background: #eef4ff; }
+    .error { margin-top: 24px; padding: 16px; border-radius: 10px; background: #ffeaea; color: #a60000; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Diabetes Prediction</h1>
+    <p>Enter the patient features and click Predict to get the probability and class result.</p>
+    <form id="predictionForm">
+      <label>Pregnancies<input name="Pregnancies" type="number" step="1" value="2" required /></label>
+      <label>Glucose<input name="Glucose" type="number" step="0.1" value="120" required /></label>
+      <label>BloodPressure<input name="BloodPressure" type="number" step="0.1" value="70" required /></label>
+      <label>SkinThickness<input name="SkinThickness" type="number" step="0.1" value="20" required /></label>
+      <label>Insulin<input name="Insulin" type="number" step="0.1" value="79" required /></label>
+      <label>BMI<input name="BMI" type="number" step="0.01" value="32.0" required /></label>
+      <label>DiabetesPedigreeFunction<input name="DiabetesPedigreeFunction" type="number" step="0.001" value="0.5" required /></label>
+      <label>Age<input name="Age" type="number" step="1" value="33" required /></label>
+      <button type="submit">Predict</button>
+    </form>
+    <div id="output"></div>
+  </div>
+  <script>
+    const form = document.getElementById('predictionForm');
+    const output = document.getElementById('output');
+    form.addEventListener('submit', async (event) => {
+      event.preventDefault();
+      output.innerHTML = '<div class="result">Predicting…</div>';
+      const formData = new FormData(form);
+      const payload = Object.fromEntries(formData.entries());
+      const url = 'http://127.0.0.1:8000/predict';
+      try {
+        const response = await fetch(url, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(payload)
+        });
+        const data = await response.json();
+        if (!response.ok) {
+          output.innerHTML = `<div class="error"><strong>Error:</strong> ${data.error || 'Unexpected response'}</div>`;
+          return;
+        }
+        output.innerHTML = `
+          <div class="result">
+            <p><strong>Predicted probability:</strong> ${data.probability}</p>
+            <p><strong>Predicted class:</strong> ${data.predicted_class}</p>
+          </div>
+        `;
+      } catch (error) {
+        output.innerHTML = `<div class="error"><strong>Request failed:</strong> ${error.message}</div>`;
+      }
+    });
+  </script>
+</body>
+</html>

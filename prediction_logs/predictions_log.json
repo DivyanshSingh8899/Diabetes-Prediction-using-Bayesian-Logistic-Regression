@@ -1,0 +1,38 @@
+[
+  [
+    {
+      "timestamp": "2026-04-08T22:30:24+0530",
+      "input": {
+        "Pregnancies": "3",
+        "Glucose": "140",
+        "BloodPressure": "90",
+        "SkinThickness": "30",
+        "Insulin": "80",
+        "BMI": "35",
+        "DiabetesPedigreeFunction": "1.2",
+        "Age": "40"
+      },
+      "prediction": {
+        "probability": 0.7114,
+        "predicted_class": 1
+      }
+    }
+  ],
+  {
+    "timestamp": "2026-04-08T22:32:15+0530",
+    "input": {
+      "Pregnancies": "4",
+      "Glucose": "120",
+      "BloodPressure": "140",
+      "SkinThickness": "12",
+      "Insulin": "20",
+      "BMI": "44.0",
+      "DiabetesPedigreeFunction": "4.0",
+      "Age": "42"
+    },
+    "prediction": {
+      "probability": 0.98,
+      "predicted_class": 1
+    }
+  }
+]

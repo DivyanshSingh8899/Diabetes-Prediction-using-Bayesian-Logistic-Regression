@@ -1,0 +1,111 @@
+[1] "--------Traditional logistic model for:diabetes_std_bal----------"
+
+Call:
+glm(formula = Outcome ~ ., family = binomial(link = "logit"), 
+    data = train_set)
+
+Coefficients:
+                         Estimate Std. Error z value Pr(>|z|)    
+(Intercept)              -0.46326    0.21520  -2.153 0.031345 *  
+Pregnancies               0.36669    0.27585   1.329 0.183735    
+Glucose                   1.35328    0.27266   4.963 6.94e-07 ***
+BloodPressure             0.09986    0.25306   0.395 0.693134    
+SkinThickness             0.25197    0.26486   0.951 0.341441    
+Insulin                  -0.10537    0.24004  -0.439 0.660676    
+BMI                       0.20412    0.32355   0.631 0.528116    
+DiabetesPedigreeFunction  0.81449    0.23347   3.489 0.000485 ***
+Age                       0.49811    0.33305   1.496 0.134755    
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+(Dispersion parameter for binomial family taken to be 1)
+
+    Null deviance: 252.31  on 181  degrees of freedom
+Residual deviance: 153.66  on 173  degrees of freedom
+AIC: 171.66
+
+Number of Fisher Scoring iterations: 5
+
+[1] "--------Traditional logistic model for:diabetes_std_bal----------"
+
+Call:
+glm(formula = Outcome ~ ., family = binomial(link = "logit"), 
+    data = train_set)
+
+Coefficients:
+                         Estimate Std. Error z value Pr(>|z|)    
+(Intercept)              -0.46326    0.21520  -2.153 0.031345 *  
+Pregnancies               0.36669    0.27585   1.329 0.183735    
+Glucose                   1.35328    0.27266   4.963 6.94e-07 ***
+BloodPressure             0.09986    0.25306   0.395 0.693134    
+SkinThickness             0.25197    0.26486   0.951 0.341441    
+Insulin                  -0.10537    0.24004  -0.439 0.660676    
+BMI                       0.20412    0.32355   0.631 0.528116    
+DiabetesPedigreeFunction  0.81449    0.23347   3.489 0.000485 ***
+Age                       0.49811    0.33305   1.496 0.134755    
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+(Dispersion parameter for binomial family taken to be 1)
+
+    Null deviance: 252.31  on 181  degrees of freedom
+Residual deviance: 153.66  on 173  degrees of freedom
+AIC: 171.66
+
+Number of Fisher Scoring iterations: 5
+
+Area under the curve: 0.7548
+           
+binary_pred  0  1
+          0 30 15
+          1  9 24
+      hit_rate
+[1,] 0.6923077
+[1] "-----------------------------------------------------------------------"
+[1] "--------Traditional logistic model for:diabetes_std_bal----------"
+
+Call:
+glm(formula = Outcome ~ ., family = binomial(link = "logit"), 
+    data = train_set)
+
+Coefficients:
+                         Estimate Std. Error z value Pr(>|z|)    
+(Intercept)              -0.46326    0.21520  -2.153 0.031345 *  
+Pregnancies               0.36669    0.27585   1.329 0.183735    
+Glucose                   1.35328    0.27266   4.963 6.94e-07 ***
+BloodPressure             0.09986    0.25306   0.395 0.693134    
+SkinThickness             0.25197    0.26486   0.951 0.341441    
+Insulin                  -0.10537    0.24004  -0.439 0.660676    
+BMI                       0.20412    0.32355   0.631 0.528116    
+DiabetesPedigreeFunction  0.81449    0.23347   3.489 0.000485 ***
+Age                       0.49811    0.33305   1.496 0.134755    
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+(Dispersion parameter for binomial family taken to be 1)
+
+    Null deviance: 252.31  on 181  degrees of freedom
+Residual deviance: 153.66  on 173  degrees of freedom
+AIC: 171.66
+
+Number of Fisher Scoring iterations: 5
+
+Area under the curve: 0.7548
+           
+binary_pred  0  1
+          0 30 15
+          1  9 24
+      hit_rate
+[1,] 0.6923077
+[1] "-----------------------------------------------------------------------"
+[1] "--------Bayesian logistic model for:diabetes_std_bal----------"
+[1]  0.09983731  0.39279156  1.46549874  0.12676941  0.29550415 -0.08726956
+[7]  0.22078731  0.93997070  0.57253428
+Area under the curve: 0.7574
+           
+binary_pred  0  1
+          0 27 11
+          1 12 28
+      hit_rate
+[1,] 0.7051282
+[1] "-----------------------------------------------------------------------"
